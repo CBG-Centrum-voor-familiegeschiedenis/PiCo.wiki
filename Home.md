@@ -1,6 +1,4 @@
-Welcome to the PiCo wiki!
-
-Here we post the minutes of the last meeting, which was: **February 2025**.
+Welcome to the PiCo wiki! Here we post the minutes of the last meeting, which was: **February 2025**.
 
 During the last meeting, we discussed three topics:
 
