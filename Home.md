@@ -1,10 +1,8 @@
 Welcome to the PiCo wiki!
 
-Here we post the minutes of the last meeting.
+Here we post the minutes of the last meeting, which was: **February 2025**.
 
-2025, February
-
-During the meeting, we discussed three topics:
+During the last meeting, we discussed three topics:
 
 - Releasing a new version of the PiCo Model to phase out dependencies on the bio ontology, as the bio ontology is no longer maintained. picom:event will replace bio:event and concomitant concepts are included in the PiCo Terminology (picot).
 
