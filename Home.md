@@ -8,4 +8,4 @@ During the last meeting, we discussed three topics:
 
 - The Digital Dutch Heritage Network (NDE) guidelines differ from the PiCo Model for describing place names and sources. We suggested minor modifications on the NDE guidelines for modeling place names to allow accurate descriptions of historical place names. We will implement the guideline that each sdo:ArchiveComponent needs a sdo:creator. The information in this field will be identical to the guidelines for the Records in Context hasOrhadAccumulator property, as PiCo already encourages data providers to describe their sources with both PiCo and RiCo.
 
-The next meeting will be 
+The next meeting will be in April 2026.
